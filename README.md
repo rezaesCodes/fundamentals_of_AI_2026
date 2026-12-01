@@ -1,4 +1,4 @@
-# Fundamentals of AI - Mini Projects (2026)
+# Fundamentals of AI — Mini Projects (2026)
 
 Course project hub: https://rezaesCodes.github.io/fundamentals_of_AI_2026/
 
@@ -12,15 +12,23 @@ Course project hub: https://rezaesCodes.github.io/fundamentals_of_AI_2026/
    - [Full answer notebook — seed 12345678](Project_1_MLP/proj1-s/proj1-s.ipynb)
    - [Answer dataset — seed 12345678](Project_1_MLP/proj1-s/nonlinear_mlp_data_seed_12345678.csv)
 
-2. **Integrated Engineering Project** — Time Series, K-Means, SOM & Hopfield. [Teaching guide](Project_2_Integrated_TimeSeries_KMeans_SOM_Hopfield/01_Guide_Solved_Examples.ipynb) is available; student questions, data generator, datasets, and instructor solution are not part of this public release.
-3. **Mamdani Fuzzy Inference Systems** — coming soon.
-4. **TSK Fuzzy Inference Systems** — coming soon.
-5. **Optimization Algorithms** — coming soon.
+2. **Integrated Engineering Project** — Time Series, K-Means, SOM & Hopfield. The [teaching guide](Project_2_Integrated_TimeSeries_KMeans_SOM_Hopfield/01_Guide_Solved_Examples.ipynb) is available; student questions, data generator, datasets, and instructor solution are not part of this public release.
+
+3. **Mamdani & TSK Fuzzy Systems** — available Nov 12 to Dec 1.
+   - [Fuzzy systems guide notebook](Project_3_Mamdani_TSK_Fuzzy_Systems/proj3-g/proj3-g.ipynb)
+   - [Student question PDF](Project_3_Mamdani_TSK_Fuzzy_Systems/proj3-q/proj3-q.pdf)
+   - [Student question notebook](Project_3_Mamdani_TSK_Fuzzy_Systems/proj3-q/proj3-q.ipynb)
+
+4. **Optimization Algorithms** — upcoming.
+
+## Fuzzy project scope
+
+Mini Project 3 combines Mamdani and TSK fuzzy systems within the first four permitted syllabus topics: fuzzy basics, fuzzy inference systems, implementing fuzzy systems in Python, and TSK systems. The guide demonstrates water-tank flow estimation from a physics-based model; the student assignment estimates synchronous-generator active power. The separate fifth topic, designing fuzzy systems with reference tables, is intentionally excluded.
+
+The public repository contains student-facing materials only. Instructor answers remain in the private working repository.
 
 ## MLP dataset note
 
-The question folder contains the shared master dataset with 1,000 observations. The student notebook uses the student ID (or the sorted suffixes for a pair) to create a reproducible seed and select a group-specific subset of 100 rows. Keep the question notebook and master CSV together when running locally or in Colab.
+The MLP question folder contains the shared master dataset with 1,000 observations. The student notebook uses the student ID (or the sorted suffixes for a pair) to create a reproducible seed and select a group-specific subset of 100 rows. Keep the question notebook and master CSV together when running locally or in Colab.
 
 The answer folder contains the completed reference notebook and its generated 100-row dataset for seed 12345678.
-
-The private working repository contains instructor/reference material and drafts; this public repository is intended for student-facing releases.
