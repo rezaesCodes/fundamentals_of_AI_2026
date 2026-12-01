@@ -19,7 +19,7 @@ Course project hub: https://rezaesCodes.github.io/fundamentals_of_AI_2026/
    - [Student question PDF](Project_3_Mamdani_TSK_Fuzzy_Systems/proj3-q/proj3-q.pdf)
    - [Student question notebook](Project_3_Mamdani_TSK_Fuzzy_Systems/proj3-q/proj3-q.ipynb)
 
-4. **Optimization Algorithms** — upcoming.
+4. **Fuzzy Systems with Reference Tables** — upcoming; a separate project for the fifth fuzzy-systems syllabus subsection.\n\n5. **Optimization Algorithms** — upcoming.
 
 ## Fuzzy project scope
 
@@ -32,3 +32,8 @@ The public repository contains student-facing materials only. Instructor answers
 The MLP question folder contains the shared master dataset with 1,000 observations. The student notebook uses the student ID (or the sorted suffixes for a pair) to create a reproducible seed and select a group-specific subset of 100 rows. Keep the question notebook and master CSV together when running locally or in Colab.
 
 The answer folder contains the completed reference notebook and its generated 100-row dataset for seed 12345678.
+
+
+## Separate reference-table fuzzy project
+
+Mini Project 4 is reserved for the fifth fuzzy-systems syllabus subsection: designing fuzzy systems with reference tables. It is intentionally separate from Mini Project 3 (Mamdani and TSK). Its student guide, question materials, and answer materials have not yet been published in this public repository.
