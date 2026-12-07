@@ -18,4 +18,8 @@ Run the generator from the `proj2-q` folder to create the datasets needed by the
 python generate_project_data.py --seed 12345678 --output data
 ```
 
-The instructor answer notebook and grading materials remain in the private course repository and are not part of this public release.
+## 03 — Instructor answer
+
+- [Instructor answer solution](proj2-s/proj2-s.ipynb)
+
+The public answer notebook is provided as a worked reference for the integrated Project 2 topics.
