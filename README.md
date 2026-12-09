@@ -22,7 +22,6 @@ Course project hub: https://rezaesCodes.github.io/fundamentals_of_AI_2026/
 4. **Fuzzy Systems with Reference Tables** — available Dec 2 to Dec 11.
    - [Reference-table guide notebook](Project_4_Fuzzy_Reference_Tables/g/proj4-g.ipynb)
    - [Student question notebook](Project_4_Fuzzy_Reference_Tables/q/proj4-q.ipynb)
-   - [Printable Persian question sheet](Project_4_Fuzzy_Reference_Tables/q/Mini_Project_4_Reference_Table_Questions.docx)
    - [Python requirements](Project_4_Fuzzy_Reference_Tables/q/requirements_mini_project_4.txt)
 
 5. **Optimization Algorithms** — upcoming.
@@ -39,7 +38,3 @@ The MLP question folder contains the shared master dataset with 1,000 observatio
 
 The answer folder contains the completed reference notebook and its generated 100-row dataset for seed 12345678.
 
-
-## Separate reference-table fuzzy project
-
-Mini Project 4 is reserved for the fifth fuzzy-systems syllabus subsection: designing fuzzy systems with reference tables. It is intentionally separate from Mini Project 3 (Mamdani and TSK). Its student guide, question materials, and answer materials have not yet been published in this public repository.
