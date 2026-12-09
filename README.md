@@ -22,7 +22,7 @@ Course project hub: https://rezaesCodes.github.io/fundamentals_of_AI_2026/
 4. **Fuzzy Systems with Reference Tables** — available Dec 2 to Dec 11.
    - [Reference-table guide notebook](Project_4_Fuzzy_Reference_Tables/g/proj4-g.ipynb)
    - [Student question notebook](Project_4_Fuzzy_Reference_Tables/q/proj4-q.ipynb)
-   - [Python requirements](Project_4_Fuzzy_Reference_Tables/q/requirements_mini_project_4.txt)
+   - [Printable question PDF](Project_4_Fuzzy_Reference_Tables/q/proj4-q.pdf)
 
 5. **Optimization Algorithms** — upcoming.
 

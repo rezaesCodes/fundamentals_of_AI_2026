@@ -1,6 +1,6 @@
 # Project 4 — Student Questions
 
-- `proj4-q.ipynb` — latest student question notebook. It uses CCPP as the main reference-table case and includes a synchronous-generator bridge to Project 3.
-- `requirements_mini_project_4.txt` — Python dependencies.
+- `proj4-q.ipynb` — student notebook with the CCPP reference-table assignment and the synchronous-generator comparison to Project 3.
+- `proj4-q.pdf` — printable Persian RTL assignment brief.
 
-Install the listed dependencies before running the notebook. The CCPP dataset is downloaded through the UCI loader if a local copy is not present.
+Instructor answers are not included in this public folder.
