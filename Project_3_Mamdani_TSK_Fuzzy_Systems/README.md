@@ -8,7 +8,7 @@ This mini-project combines Mamdani and TSK fuzzy systems within the first four p
 
 - [Guide (`proj3-g/`)](proj3-g/) — a Persian guided walkthrough using a physics-based water-tank flow model.
 - [Student questions (`proj3-q/`)](proj3-q/) — the assignment brief and notebook for synchronous-generator active-power estimation.
-- [Instructor answers (`answers/`)](answers/) — solutions are maintained in the private working repository and are not part of this public release.
+- [Instructor answers (`answers/`)](answers/) — the completed public reference solution is included.
 
 ## Scope
 
