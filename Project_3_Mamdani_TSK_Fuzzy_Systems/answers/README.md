@@ -1,5 +1,5 @@
-# Project 3 — Instructor Answers
+# Project 3 — Mamdani & TSK Answers
 
-The completed instructor answer notebooks and reference data are maintained in the private working repository.
+The completed instructor reference notebook is publicly available:
 
-This public folder intentionally does not contain instructor solutions or private grading materials.
+- [Project 3 answer notebook](proj3-s.ipynb)
