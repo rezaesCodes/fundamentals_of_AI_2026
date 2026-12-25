@@ -14,4 +14,4 @@ The question notebook uses the UCI Combined Cycle Power Plant (CCPP) dataset and
 
 ## Instructor materials
 
-Instructor answer notebooks and marking notes remain private and are not included in this public release.
+- [Completed instructor answer notebook](s/proj4-s.ipynb)
